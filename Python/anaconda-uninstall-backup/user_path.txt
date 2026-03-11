@@ -1,0 +1,1 @@
+﻿C:\Users\Admin\AppData\Local\Programs\Python\Python315\Scripts\;C:\Users\Admin\AppData\Local\Programs\Python\Python315\;C:\Users\Admin\AppData\Local\Microsoft\WindowsApps;C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\bin

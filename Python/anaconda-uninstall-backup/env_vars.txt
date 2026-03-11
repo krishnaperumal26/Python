@@ -1,0 +1,63 @@
+﻿
+Name                           Value                                                                                                                                     
+----                           -----                                                                                                                                     
+ALLUSERSPROFILE                C:\ProgramData                                                                                                                            
+APPDATA                        C:\Users\Admin\AppData\Roaming                                                                                                            
+BUNDLED_DEBUGPY_PATH           c:\Users\Admin\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\libs\debugpy                                              
+CHROME_CRASHPAD_PIPE_NAME      \\.\pipe\crashpad_11184_ADALMWKHURHYHSLI                                                                                                  
+COLORTERM                      truecolor                                                                                                                                 
+CommonProgramFiles             C:\Program Files\Common Files                                                                                                             
+CommonProgramFiles(x86)        C:\Program Files (x86)\Common Files                                                                                                       
+CommonProgramW6432             C:\Program Files\Common Files                                                                                                             
+COMPUTERNAME                   DESKTOP-GU22HUP                                                                                                                           
+ComSpec                        C:\Windows\system32\cmd.exe                                                                                                               
+DriverData                     C:\Windows\System32\Drivers\DriverData                                                                                                    
+GIT_ASKPASS                    c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\2d0aa4fb4040936c\askpass.sh                                     
+GIT_PAGER                      cat                                                                                                                                       
+HOMEDRIVE                      C:                                                                                                                                        
+HOMEPATH                       \Users\Admin                                                                                                                              
+LANG                           en_US.UTF-8                                                                                                                               
+LOCALAPPDATA                   C:\Users\Admin\AppData\Local                                                                                                              
+LOGONSERVER                    \\DESKTOP-GU22HUP                                                                                                                         
+NUMBER_OF_PROCESSORS           4                                                                                                                                         
+OneDrive                       C:\Users\Admin\OneDrive                                                                                                                   
+OneDriveConsumer               C:\Users\Admin\OneDrive                                                                                                                   
+OS                             Windows_NT                                                                                                                                
+Path                           c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\Admin\AppData\Roaming\Code\User\global...
+PATHEXT                        .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL                                                                                
+PROCESSOR_ARCHITECTURE         AMD64                                                                                                                                     
+PROCESSOR_IDENTIFIER           Intel64 Family 6 Model 61 Stepping 4, GenuineIntel                                                                                        
+PROCESSOR_LEVEL                6                                                                                                                                         
+PROCESSOR_REVISION             3d04                                                                                                                                      
+ProgramData                    C:\ProgramData                                                                                                                            
+ProgramFiles                   C:\Program Files                                                                                                                          
+ProgramFiles(x86)              C:\Program Files (x86)                                                                                                                    
+ProgramW6432                   C:\Program Files                                                                                                                          
+PSExecutionPolicyPreference    Bypass                                                                                                                                    
+PSModulePath                   C:\Users\Admin\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1....
+PUBLIC                         C:\Users\Public                                                                                                                           
+PYDEVD_DISABLE_FILE_VALIDATION 1                                                                                                                                         
+PYTHON_BASIC_REPL              1                                                                                                                                         
+PYTHONSTARTUP                  c:\Users\Admin\AppData\Roaming\Code\User\workspaceStorage\8ec1ca6f5b591bd0948ca39d7f79993b\ms-python.python\pythonrc.py                   
+SESSIONNAME                    Console                                                                                                                                   
+SynaProgDir                    Synaptics\SynTP                                                                                                                           
+SystemDrive                    C:                                                                                                                                        
+SystemRoot                     C:\Windows                                                                                                                                
+TEMP                           C:\Users\Admin\AppData\Local\Temp                                                                                                         
+TERM_PROGRAM                   vscode                                                                                                                                    
+TERM_PROGRAM_VERSION           1.109.5                                                                                                                                   
+TMP                            C:\Users\Admin\AppData\Local\Temp                                                                                                         
+USERDOMAIN                     DESKTOP-GU22HUP                                                                                                                           
+USERDOMAIN_ROAMINGPROFILE      DESKTOP-GU22HUP                                                                                                                           
+USERNAME                       Admin                                                                                                                                     
+USERPROFILE                    C:\Users\Admin                                                                                                                            
+VSCODE_DEBUGPY_ADAPTER_ENDP... c:\Users\Admin\.vscode\extensions\ms-python.debugpy-2025.18.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-edd413d346251966.txt      
+VSCODE_GIT_ASKPASS_EXTRA_ARGS                                                                                                                                            
+VSCODE_GIT_ASKPASS_MAIN        c:\Users\Admin\AppData\Roaming\Code\User\globalStorage\vscode.git\askpass\2d0aa4fb4040936c\askpass-main.js                                
+VSCODE_GIT_ASKPASS_NODE        C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                          
+VSCODE_GIT_IPC_HANDLE          \\.\pipe\vscode-git-91f3fc0c33-sock                                                                                                       
+VSCODE_INJECTION               1                                                                                                                                         
+VSCODE_PYTHON_AUTOACTIVATE_... 1                                                                                                                                         
+windir                         C:\Windows                                                                                                                                
+
+

@@ -1,0 +1,8 @@
+﻿Checking common Anaconda locations:
+C:\\ProgramData\\Anaconda3 => False
+C:\\ProgramData\\anaconda3 => False
+C:\Users\Admin\\Anaconda3 => False
+C:\Users\Admin\\anaconda3 => False
+C:\Users\Admin\\Miniconda3 => False
+C:\\Anaconda3 => False
+conda not found on PATH
